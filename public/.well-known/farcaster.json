@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Resilience Rituals",
+    "subtitle": "Built with Zara",
+    "description": "Resilience Rituals is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app",
+    "splashImageUrl": "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app/image.png",
+    "tagline": "Resilience Rituals",
+    "screenshotUrls": [
+      "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app/screenshot.png",
+      "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://d3c0dec96e4c4530bb6e4b696214088b-xwet-lisx6p32t-vistara.vercel.app/api/webhook"
+  }
+}
